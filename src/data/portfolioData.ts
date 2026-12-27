@@ -1,4 +1,4 @@
-export type ProjectId = 'pulsecheck' | 'ritual-roast' | 'otel-demo';
+export type ProjectId = 'pulsecheck' | 'ritual-roast';
 
 export interface PulseCheckStage {
   id: 'console' | 'iac' | 'eks';
@@ -73,7 +73,7 @@ export const PROFILE = {
   portraitPath: 'assets/aistudio/31addd4d-d421-4a74-a6f2-0b8dd00d37cf_463e8300.png',
   cvPath: 'assets/aistudio/Yakup_Sipahi_CV.pdf',
   cvDownloadName: 'Yakup_Sipahi_CV.pdf',
-  headline: 'Designing and operating resilient cloud infrastructure on AWS.',
+  headline: 'Designing and operating resilient multi-cloud infrastructure.',
   subhead:
     'Hands-on with multi-architecture AWS deployments, Terraform IaC, Kubernetes, and GitOps pipelines. Backed by production operations experience delivering zero-downtime upgrades, right-sizing, and automated disaster recovery.',
   availability: 'AWS Certified Solutions Architect – Associate · Open to Cloud & DevOps roles',
@@ -89,29 +89,6 @@ export const PROFILE = {
     { name: 'Chinese', level: 'Proficient' },
   ],
 };
-
-export const PROOF_METRICS = [
-  {
-    value: '30+',
-    label: 'Compute instances right-sized',
-    context: 'Eliminated idle spend via CloudEye analysis at Clous Cloud',
-  },
-  {
-    value: '7+',
-    label: 'Production DBs & ECS protected',
-    context: 'Automated 5-minute incremental backups & tuned retention',
-  },
-  {
-    value: '17',
-    label: 'ECS hosts hardened',
-    context: 'OS-level vulnerability remediation & Cloud Firewall rules',
-  },
-  {
-    value: '6',
-    label: 'Cloud certifications earned',
-    context: 'AWS Solutions Architect – Associate + 5 Huawei Cloud credentials',
-  },
-];
 
 export const PULSECHECK_STAGES: PulseCheckStage[] = [
   {
@@ -229,18 +206,6 @@ export const RITUAL_ROAST_TIERS: RitualRoastTier[] = [
     ],
   },
 ];
-
-export const OTEL_DEMO_INFO = {
-  id: 'otel-demo' as const,
-  title: 'OpenTelemetry Demo (Observability Lab)',
-  kicker: 'Fork & Study · Distributed Tracing & Telemetry',
-  repoUrl: 'https://github.com/ykpsph/opentelemetry-demo',
-  upstreamUrl: 'https://github.com/open-telemetry/opentelemetry-demo',
-  summary:
-    'Hands-on deployment environment forked from the official CNCF OpenTelemetry Astronomy Shop reference repository to explore multi-service telemetry pipelines, distributed tracing, metrics collection, and observability tooling.',
-  note: 'Transparently included as a reference lab fork rather than an original application.',
-  stack: ['OpenTelemetry', 'Kubernetes', 'Docker', 'Prometheus', 'Grafana', 'Distributed Tracing'],
-};
 
 export const EXPERIENCE: ExperienceItem[] = [
   {
