@@ -71,7 +71,7 @@ export const PROFILE = {
   phone: '+90 507 787 42 36',
   phoneHref: 'tel:+905077874236',
   portraitPath: '/assets/aistudio/31addd4d-d421-4a74-a6f2-0b8dd00d37cf_463e8300.png',
-  cvPath: '/assets/aistudio/Yakup_Sipahi_CV_290f199f.pdf',
+  cvPath: '/assets/aistudio/Yakup_Sipahi_CV.pdf',
   cvDownloadName: 'Yakup_Sipahi_CV.pdf',
   headline: 'Designing and operating resilient cloud infrastructure across AWS and Huawei Cloud.',
   subhead:
