@@ -73,9 +73,9 @@ export const PROFILE = {
   portraitPath: 'assets/aistudio/31addd4d-d421-4a74-a6f2-0b8dd00d37cf_463e8300.png',
   cvPath: 'assets/aistudio/Yakup_Sipahi_CV.pdf',
   cvDownloadName: 'Yakup_Sipahi_CV.pdf',
-  headline: 'Designing and operating resilient multi-cloud infrastructure.',
+  headline: 'Designing and operating resilient cloud-native infrastructure.',
   subhead:
-    'Hands-on with multi-architecture AWS deployments, Terraform IaC, Kubernetes, and GitOps pipelines. Backed by production operations experience delivering zero-downtime upgrades, right-sizing, and automated disaster recovery.',
+    'Hands-on experience across AWS and Huawei Cloud, specializing in Terraform IaC, Kubernetes, and GitOps pipelines. Backed by production operations experience delivering zero-downtime upgrades, right-sizing, and automated disaster recovery.',
   availability: 'AWS Certified Solutions Architect – Associate · Open to Cloud & DevOps roles',
   links: {
     linkedin: 'https://www.linkedin.com/in/yakup-sipahi/',

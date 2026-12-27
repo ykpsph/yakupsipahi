@@ -91,7 +91,7 @@ function PortraitAvatar() {
       alt="Portrait of Yakup Sipahi, Cloud Engineer and DevOps Engineer"
       referrerPolicy="no-referrer"
       onError={() => setFailed(true)}
-      className="w-full h-full object-cover object-top"
+      className="w-full h-full object-cover object-top scale-[1.03]"
     />
   );
 }
@@ -381,10 +381,12 @@ export default function App() {
                   </div>
                 </div>
 
-                {/* Compact Portrait Image Only */}
+                {/* Refined Portrait Frame */}
                 <div className="shrink-0 self-start sm:self-center">
-                  <div className="w-36 h-36 sm:w-44 sm:h-44 lg:w-48 lg:h-48 rounded-2xl overflow-hidden bg-[#EDF1F7] border border-[#DFE3EA]">
-                    <PortraitAvatar />
+                  <div className="w-44 aspect-[4/5] sm:w-52 lg:w-60 rounded-3xl overflow-hidden bg-white border border-[#D5DCE6] shadow-md shadow-[#0F1419]/8 p-1.5">
+                    <div className="w-full h-full rounded-[18px] overflow-hidden bg-[#EDF1F7]">
+                      <PortraitAvatar />
+                    </div>
                   </div>
                 </div>
               </div>
@@ -669,7 +671,7 @@ export default function App() {
                 <div
                   role="tablist"
                   aria-label="Select work experience"
-                  className="inline-flex flex-wrap items-center gap-1 p-1 bg-[#E9ECF1] rounded-lg"
+                  className="inline-flex flex-wrap items-center gap-1 p-1 bg-[#DDE2EA] border border-[#C8D0DC] rounded-xl"
                 >
                   {EXPERIENCE.map((item) => (
                     <button
@@ -678,10 +680,10 @@ export default function App() {
                       aria-selected={activeExpId === item.id}
                       type="button"
                       onClick={() => setActiveExpId(item.id)}
-                      className={`px-3.5 py-1.5 text-xs font-medium rounded-md transition-colors whitespace-nowrap shrink-0 ${
+                      className={`px-3.5 py-1.5 text-xs rounded-lg transition-all whitespace-nowrap shrink-0 cursor-pointer ${
                         activeExpId === item.id
-                          ? 'bg-white text-[#0F1419] shadow-xs'
-                          : 'text-[#434C59] hover:text-[#0F1419]'
+                          ? 'bg-white text-[#0F1419] font-semibold shadow-sm'
+                          : 'text-[#333C49] font-medium hover:text-[#0F1419] hover:bg-white/60'
                       }`}
                     >
                       {item.id === 'independent' ? 'Independent' : item.company}
