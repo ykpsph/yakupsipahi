@@ -64,8 +64,8 @@ export interface EducationItem {
 
 export const PROFILE = {
   name: 'Yakup Sipahi',
-  role: 'Cloud Infrastructure & DevOps Engineer',
-  targetRoles: 'Cloud Engineer · Cloud Infrastructure Engineer · DevOps Engineer',
+  role: 'Cloud Engineer / DevOps Engineer',
+  targetRoles: 'Cloud Engineer / DevOps Engineer',
   location: 'Istanbul, Turkey',
   email: 'yakupwork86@gmail.com',
   phone: '+90 507 787 42 36',
@@ -73,10 +73,10 @@ export const PROFILE = {
   portraitPath: 'assets/aistudio/31addd4d-d421-4a74-a6f2-0b8dd00d37cf_463e8300.png',
   cvPath: 'assets/aistudio/Yakup_Sipahi_CV.pdf',
   cvDownloadName: 'Yakup_Sipahi_CV.pdf',
-  headline: 'Designing and operating resilient cloud infrastructure across AWS and Huawei Cloud.',
+  headline: 'Designing and operating resilient cloud infrastructure on AWS.',
   subhead:
     'Hands-on with multi-architecture AWS deployments, Terraform IaC, Kubernetes, and GitOps pipelines. Backed by production operations experience delivering zero-downtime upgrades, right-sizing, and automated disaster recovery.',
-  availability: 'AWS Certified Solutions Architect – Associate · Open to Cloud & Infrastructure roles',
+  availability: 'AWS Certified Solutions Architect – Associate · Open to Cloud & DevOps roles',
   links: {
     linkedin: 'https://www.linkedin.com/in/yakup-sipahi/',
     github: 'https://github.com/ykpsph',
