@@ -44,9 +44,53 @@
   will-change: transform;
 }
 
+@keyframes flow-dash {
+  to {
+    stroke-dashoffset: -28;
+  }
+}
+
+@keyframes node-halo {
+  0%, 100% {
+    opacity: 0.48;
+  }
+  50% {
+    opacity: 0.92;
+  }
+}
+
+@keyframes chip-pop {
+  from {
+    opacity: 0;
+    transform: translateY(4px) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.flow-edge-active {
+  stroke-dasharray: 8 6;
+  animation: flow-dash 0.75s linear infinite;
+}
+
+.node-halo-active {
+  animation: node-halo 1.8s ease-in-out infinite;
+}
+
+.chip-pop {
+  animation: chip-pop 280ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
 @media (prefers-reduced-motion: reduce) {
   .slide-track {
     transition: none;
+  }
+  .flow-edge-active,
+  .node-halo-active,
+  .chip-pop {
+    animation: none;
   }
   *, *::before, *::after {
     transition-duration: 0.01ms !important;

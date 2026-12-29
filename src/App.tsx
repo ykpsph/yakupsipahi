@@ -22,6 +22,7 @@ import {
   PulseCheckStage,
   RitualRoastTier,
 } from './data/portfolioData';
+import PulseCheckFlowAnimator from './components/PulseCheckFlowAnimator';
 
 type SlideId =
   | 'overview'
@@ -396,9 +397,9 @@ export default function App() {
           {/* SLIDE 1: PULSECHECK */}
           <section
             aria-label="PulseCheck"
-            className="w-full h-full shrink-0 overflow-y-auto md:overflow-hidden flex items-center"
+            className="w-full h-full shrink-0 overflow-y-auto"
           >
-            <div className="max-w-5xl w-full mx-auto px-5 sm:px-8 py-4">
+            <div className="max-w-6xl w-full mx-auto px-5 sm:px-8 py-6 space-y-5">
               <div className="bg-white rounded-2xl border border-[#DFE3EA] overflow-hidden">
                 <div className="px-6 py-5 border-b border-[#DFE3EA] flex flex-col md:flex-row md:items-center justify-between gap-4">
                   <div className="space-y-1.5 max-w-2xl">
@@ -505,6 +506,8 @@ export default function App() {
                   </div>
                 </div>
               </div>
+
+              <PulseCheckFlowAnimator />
             </div>
           </section>
 
