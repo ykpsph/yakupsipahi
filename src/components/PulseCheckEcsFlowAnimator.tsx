@@ -36,7 +36,7 @@ import {
 
 type FlowCategory = 'user' | 'app' | 'monitoring' | 'iac';
 type FilterMode = 'all' | FlowCategory;
-type ViewMode = 'animated' | 'lld' | 'annotated';
+type ViewMode = 'animated' | 'lld';
 
 type NodeId =
   | 'users'
@@ -832,7 +832,6 @@ export default function PulseCheckEcsFlowAnimator() {
             [
               { id: 'animated', label: 'Animated Flow' },
               { id: 'lld', label: 'Clean LLD' },
-              { id: 'annotated', label: 'Annotated Flow' },
             ] as const
           ).map((tab) => (
             <button
@@ -858,18 +857,6 @@ export default function PulseCheckEcsFlowAnimator() {
             <img
               src="assets/aistudio/PulseCheck_04_ECS_clean.png"
               alt="Clean bubble-free PulseCheck 04 ECS Fargate Low Level Architecture Diagram"
-              className="w-full h-auto block"
-            />
-          </div>
-        </div>
-      )}
-
-      {viewMode === 'annotated' && (
-        <div className="p-4 sm:p-6 bg-[#F9FAFB]">
-          <div className="rounded-xl border border-[#DFE3EA] bg-white overflow-hidden">
-            <img
-              src="assets/aistudio/Gemini_Generated_Image_e0ae1ad75369eaa1_cf7c6817.jpeg"
-              alt="Annotated PulseCheck 04 ECS Fargate Architecture Flow"
               className="w-full h-auto block"
             />
           </div>

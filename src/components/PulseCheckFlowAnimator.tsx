@@ -42,7 +42,7 @@ import {
 
 type FlowCategory = 'user' | 'app' | 'cicd' | 'monitoring' | 'iac';
 type FilterMode = 'all' | FlowCategory;
-type ViewMode = 'animated' | 'lld' | 'annotated';
+type ViewMode = 'animated' | 'lld';
 
 type NodeId =
   | 'users'
@@ -1098,7 +1098,6 @@ export default function PulseCheckFlowAnimator() {
             [
               { id: 'animated', label: 'Animated Flow' },
               { id: 'lld', label: 'Original LLD' },
-              { id: 'annotated', label: 'Annotated Flow' },
             ] as const
           ).map((tab) => (
             <button
@@ -1124,18 +1123,6 @@ export default function PulseCheckFlowAnimator() {
             <img
               src="assets/aistudio/PulseCheck_03_LLD_216acb36.png"
               alt="Original PulseCheck 03 Low Level Architecture Diagram"
-              className="w-full h-auto block"
-            />
-          </div>
-        </div>
-      )}
-
-      {viewMode === 'annotated' && (
-        <div className="p-4 sm:p-6 bg-[#F9FAFB]">
-          <div className="rounded-xl border border-[#DFE3EA] bg-white overflow-hidden">
-            <img
-              src="assets/aistudio/PulseCheck_03_LLD_ANLATIM_c907937e.png"
-              alt="Annotated PulseCheck 03 EKS Architecture Flow"
               className="w-full h-auto block"
             />
           </div>
