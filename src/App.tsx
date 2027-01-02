@@ -23,6 +23,7 @@ import {
   RitualRoastTier,
 } from './data/portfolioData';
 import PulseCheckFlowAnimator from './components/PulseCheckFlowAnimator';
+import PulseCheckEcsFlowAnimator from './components/PulseCheckEcsFlowAnimator';
 
 type SlideId =
   | 'overview'
@@ -404,13 +405,13 @@ export default function App() {
                 <div className="px-6 py-5 border-b border-[#DFE3EA] flex flex-col md:flex-row md:items-center justify-between gap-4">
                   <div className="space-y-1.5 max-w-2xl">
                     <p className="text-xs font-medium text-[#1D4ED8]">
-                      Project 1 of 2 · AWS · Terraform · Ansible · EKS · ArgoCD
+                      Project 1 of 2 · AWS · Terraform · CloudFormation · EKS · ECS Fargate
                     </p>
                     <h2 className="text-xl sm:text-2xl font-bold tracking-tight text-[#0F1419]">
-                      PulseCheck — AWS Deployment & GitOps Platform
+                      PulseCheck — AWS Deployment &amp; GitOps Platform
                     </h2>
                     <p className="text-sm leading-snug text-[#434C59]">
-                      Uptime and AWS resource monitoring platform (React, FastAPI, PostgreSQL, SQS worker) deployed across three progressive stages — from AWS Console to Terraform/Ansible IaC and GitOps on Amazon EKS.
+                      Uptime and AWS resource monitoring platform (React, FastAPI, PostgreSQL, SQS worker) deployed across four progressive stages — from AWS Console to Terraform/Ansible IaC, GitOps on Amazon EKS, and serverless ECS Fargate with CloudFormation.
                     </p>
                   </div>
                   <a
@@ -507,7 +508,51 @@ export default function App() {
                 </div>
               </div>
 
-              <PulseCheckFlowAnimator />
+              <div className="space-y-3">
+                <div className="flex flex-wrap items-center justify-between gap-3 px-1">
+                  <p className="text-xs font-semibold uppercase tracking-wide text-[#646E7D]">
+                    Interactive Architecture Diagrams
+                  </p>
+                  <div
+                    role="tablist"
+                    aria-label="Select PulseCheck architecture diagram"
+                    className="inline-flex items-center gap-1 p-1 bg-[#E5E8EF] rounded-lg"
+                  >
+                    <button
+                      role="tab"
+                      aria-selected={pulseStage !== 'ecs'}
+                      type="button"
+                      onClick={() => setPulseStage('eks')}
+                      className={`px-3 py-1.5 text-xs font-semibold rounded-md transition-colors whitespace-nowrap cursor-pointer ${
+                        pulseStage !== 'ecs'
+                          ? 'bg-white text-[#1D4ED8] shadow-xs'
+                          : 'text-[#434C59] hover:text-[#0F1419]'
+                      }`}
+                    >
+                      03 · EKS + GitOps
+                    </button>
+                    <button
+                      role="tab"
+                      aria-selected={pulseStage === 'ecs'}
+                      type="button"
+                      onClick={() => setPulseStage('ecs')}
+                      className={`px-3 py-1.5 text-xs font-semibold rounded-md transition-colors whitespace-nowrap cursor-pointer ${
+                        pulseStage === 'ecs'
+                          ? 'bg-white text-[#7C3AED] shadow-xs'
+                          : 'text-[#434C59] hover:text-[#0F1419]'
+                      }`}
+                    >
+                      04 · ECS Fargate + CFN
+                    </button>
+                  </div>
+                </div>
+
+                {pulseStage === 'ecs' ? (
+                  <PulseCheckEcsFlowAnimator />
+                ) : (
+                  <PulseCheckFlowAnimator />
+                )}
+              </div>
             </div>
           </section>
 

@@ -1,7 +1,7 @@
 export type ProjectId = 'pulsecheck' | 'ritual-roast';
 
 export interface PulseCheckStage {
-  id: 'console' | 'iac' | 'eks';
+  id: 'console' | 'iac' | 'eks' | 'ecs';
   label: string;
   shortLabel: string;
   summary: string;
@@ -140,6 +140,23 @@ export const PULSECHECK_STAGES: PulseCheckStage[] = [
       'Built a full GitOps delivery loop: Jenkins pushes versioned container images to ECR while ArgoCD reconciles Helm charts onto EKS.',
       'Removed static AWS credentials by binding pod service accounts directly via IAM Roles for Service Accounts (IRSA).',
       'Injected database and runtime secrets securely from AWS Secrets Manager and monitored FastAPI with Prometheus and Grafana.',
+    ],
+  },
+  {
+    id: 'ecs',
+    label: 'Stage 4 · ECS Fargate & CloudFormation',
+    shortLabel: 'ECS Fargate + CFN',
+    summary:
+      'Serverless container architecture running frontend, FastAPI, and SQS worker tasks on Amazon ECS Fargate, provisioned via two CloudFormation stacks with zero cluster management.',
+    provisioning: 'Two CloudFormation stacks (01-network-data.yaml & 02-ecs-service.yaml)',
+    compute: 'ECS Fargate cluster (2 frontend, 2 api, 1 worker task with StopTimeout: 120)',
+    delivery: 'Immutable ECR images with DeploymentCircuitBreaker rollback protection',
+    security: 'IAM Task Role & Task Execution Role reading Secrets Manager (DATABASE_URL, INTERNAL_API_KEY)',
+    observability: 'CloudWatch Logs (/ecs/pulsecheck-04/*, /aws/lambda/*) + SNS alerts & SQS DLQ',
+    highlights: [
+      'Provisioned networking, data, and Fargate compute declaratively using split CloudFormation stacks with DeletionPolicy: Delete for clean teardowns.',
+      'Replaced Kubernetes node management with serverless ECS Fargate tasks behind an internet-facing ALB (/api/*, /health, /*) and EventBridge/Lambda dispatch.',
+      'Centralized container and Lambda logs into CloudWatch Logs, with IAM Task Roles pulling runtime secrets securely from Secrets Manager.',
     ],
   },
 ];

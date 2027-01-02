@@ -380,3 +380,50 @@ export function AwsRegionFlagIcon({ className = 'w-4 h-4' }: IconProps) {
     </svg>
   );
 }
+
+export function AwsCloudFormationIcon({ className = 'w-6 h-6' }: IconProps) {
+  return (
+    <svg viewBox="0 0 32 32" fill="none" className={className} aria-hidden="true">
+      <rect x="2" y="2" width="28" height="28" rx="4" fill="#E7157B" />
+      <rect x="8.5" y="7.5" width="12" height="15" rx="1.2" stroke="#FFFFFF" strokeWidth="1.6" />
+      <path d="M11.5 11.5h6M11.5 15h6M11.5 18.5h3.5" stroke="#FFFFFF" strokeWidth="1.5" strokeLinecap="round" />
+      <path d="M22.5 11.5v12.5a1 1 0 0 1-1 1H12" stroke="#FFFFFF" strokeWidth="1.5" strokeLinecap="round" />
+      <path d="M20.5 20.5l-1.8 1.8 1.8 1.8" stroke="#FFFFFF" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" opacity="0.9" />
+    </svg>
+  );
+}
+
+export function AwsEcsIcon({ className = 'w-6 h-6' }: IconProps) {
+  return (
+    <svg viewBox="0 0 32 32" fill="none" className={className} aria-hidden="true">
+      <rect x="2" y="2" width="28" height="28" rx="4" fill="#ED7100" />
+      <path
+        d="M16 6.5l8 4.6v9.8L16 25.5l-8-4.6v-9.8l8-4.6Z"
+        stroke="#FFFFFF"
+        strokeWidth="1.7"
+        strokeLinejoin="round"
+      />
+      <rect x="12" y="12.2" width="3.3" height="3.3" rx="0.4" fill="#FFFFFF" />
+      <rect x="16.7" y="12.2" width="3.3" height="3.3" rx="0.4" fill="#FFFFFF" />
+      <rect x="12" y="16.7" width="3.3" height="3.3" rx="0.4" fill="#FFFFFF" />
+      <rect x="16.7" y="16.7" width="3.3" height="3.3" rx="0.4" fill="#FFFFFF" opacity="0.65" />
+    </svg>
+  );
+}
+
+export function AwsCloudWatchIcon({ className = 'w-6 h-6' }: IconProps) {
+  return (
+    <svg viewBox="0 0 32 32" fill="none" className={className} aria-hidden="true">
+      <rect x="2" y="2" width="28" height="28" rx="4" fill="#E7157B" />
+      <path
+        d="M9.5 18.5h11a3 3 0 0 0 .3-6 4.2 4.2 0 0 0-8-1.2 3.3 3.3 0 0 0-3.3 7.2Z"
+        stroke="#FFFFFF"
+        strokeWidth="1.5"
+        strokeLinejoin="round"
+      />
+      <circle cx="19.5" cy="19.5" r="3.6" fill="#E7157B" stroke="#FFFFFF" strokeWidth="1.6" />
+      <path d="M22.2 22.2L25 25" stroke="#FFFFFF" strokeWidth="1.8" strokeLinecap="round" />
+      <path d="M9 22.5h5M9 25h3.5" stroke="#FFFFFF" strokeWidth="1.5" strokeLinecap="round" opacity="0.9" />
+    </svg>
+  );
+}
